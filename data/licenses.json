@@ -1,0 +1,281 @@
+[
+    {
+        "id": 1,
+        "software": "PixelForge",
+        "version": "2023",
+        "price": 179.99,
+        "key": "PF23A-8KD2M-X7QW4-NB93T",
+        "featured": false,
+        "discount": 0
+    },
+    {
+        "id": 2,
+        "software": "PixelForge",
+        "version": "2024",
+        "price": 199.99,
+        "key": "PF24C-3HJ7P-L2VX8-RM45Z",
+        "featured": true,
+        "discount": 15
+    },
+    {
+        "id": 3,
+        "software": "PixelForge",
+        "version": "2025",
+        "price": 229.99,
+        "key": "PF25E-9TQ4N-B6YC1-WD72K",
+        "featured": true,
+        "discount": 0
+    },
+    {
+        "id": 4,
+        "software": "CodeNest IDE",
+        "version": "3.5",
+        "price": 149.0,
+        "key": "CN35F-5RM8K-J3XD9-HP26A",
+        "featured": false,
+        "discount": 25
+    },
+    {
+        "id": 5,
+        "software": "CodeNest IDE",
+        "version": "4.0",
+        "price": 179.0,
+        "key": "CN40G-2WB6L-Q9TN3-VE81C",
+        "featured": true,
+        "discount": 0
+    },
+    {
+        "id": 6,
+        "software": "CodeNest IDE",
+        "version": "10.0",
+        "price": 199.0,
+        "key": "CN10H-7YD3F-M4KS5-ZX68R",
+        "featured": false,
+        "discount": 10
+    },
+    {
+        "id": 7,
+        "software": "ZipMaster",
+        "version": "8.0",
+        "price": 24.5,
+        "key": "ZM80J-4NP9C-T8WL2-QA57B",
+        "featured": false,
+        "discount": 40
+    },
+    {
+        "id": 8,
+        "software": "ZipMaster",
+        "version": "9.0",
+        "price": 29.5,
+        "key": "ZM90K-6VX2H-D5RG7-YJ34M",
+        "featured": false,
+        "discount": 0
+    },
+    {
+        "id": 9,
+        "software": "PixelForge",
+        "version": "2022",
+        "price": 159.99,
+        "key": "LQT8M-W86UE-V4V9D-5TWRH",
+        "featured": false,
+        "discount": 0
+    },
+    {
+        "id": 10,
+        "software": "CodeNest IDE",
+        "version": "4.5",
+        "price": 219.0,
+        "key": "WUPEZ-HWRTW-AYV32-MHCZH",
+        "featured": false,
+        "discount": 0
+    },
+    {
+        "id": 11,
+        "software": "ZipMaster",
+        "version": "7.0",
+        "price": 19.5,
+        "key": "KFHWA-D4TYN-N278Y-7V9EA",
+        "featured": true,
+        "discount": 15
+    },
+    {
+        "id": 12,
+        "software": "ZipMaster",
+        "version": "10.0",
+        "price": 34.5,
+        "key": "22ZHR-A6WL9-8CFU7-T54S8",
+        "featured": false,
+        "discount": 25
+    },
+    {
+        "id": 13,
+        "software": "SecureShield",
+        "version": "10",
+        "price": 39.0,
+        "key": "82B3W-WLGMW-UMY55-XZCAQ",
+        "featured": false,
+        "discount": 15
+    },
+    {
+        "id": 14,
+        "software": "SecureShield",
+        "version": "11",
+        "price": 49.0,
+        "key": "FTFHN-NNEEA-5ZAK4-BFJ7C",
+        "featured": false,
+        "discount": 0
+    },
+    {
+        "id": 15,
+        "software": "SecureShield",
+        "version": "12",
+        "price": 59.0,
+        "key": "PQHXZ-F9VBB-A9UXW-JXGX2",
+        "featured": false,
+        "discount": 15
+    },
+    {
+        "id": 16,
+        "software": "SecureShield",
+        "version": "13",
+        "price": 69.0,
+        "key": "6TNFN-JSGM4-JJ877-WRABB",
+        "featured": true,
+        "discount": 0
+    },
+    {
+        "id": 17,
+        "software": "OfficePro",
+        "version": "2021",
+        "price": 119.0,
+        "key": "KXMZS-RVA96-2UTQC-UL3BY",
+        "featured": false,
+        "discount": 0
+    },
+    {
+        "id": 18,
+        "software": "OfficePro",
+        "version": "2024",
+        "price": 139.0,
+        "key": "HN2XR-2CRJL-2E9NN-5UU2V",
+        "featured": false,
+        "discount": 40
+    },
+    {
+        "id": 19,
+        "software": "OfficePro",
+        "version": "2025",
+        "price": 159.0,
+        "key": "5R276-3GZ6L-TPCGL-M2X8M",
+        "featured": false,
+        "discount": 15
+    },
+    {
+        "id": 20,
+        "software": "VideoCut Studio",
+        "version": "5.1",
+        "price": 129.0,
+        "key": "JRGJ4-KF3G6-2AG69-PVM5U",
+        "featured": false,
+        "discount": 25
+    },
+    {
+        "id": 21,
+        "software": "VideoCut Studio",
+        "version": "6.0",
+        "price": 169.0,
+        "key": "7R4SA-VL8VA-VVNV6-CRS5Z",
+        "featured": true,
+        "discount": 10
+    },
+    {
+        "id": 22,
+        "software": "VideoCut Studio",
+        "version": "6.2",
+        "price": 179.0,
+        "key": "HNB5W-RTXSY-BUHMP-BUD4W",
+        "featured": false,
+        "discount": 10
+    },
+    {
+        "id": 23,
+        "software": "DataVault Backup",
+        "version": "2.0",
+        "price": 59.0,
+        "key": "G5YSY-RDA8F-S6VFW-5XM2K",
+        "featured": false,
+        "discount": 40
+    },
+    {
+        "id": 24,
+        "software": "DataVault Backup",
+        "version": "2.5",
+        "price": 69.0,
+        "key": "VJM7Z-YVUUW-AVLE4-WMK9J",
+        "featured": false,
+        "discount": 15
+    },
+    {
+        "id": 25,
+        "software": "DataVault Backup",
+        "version": "3.0",
+        "price": 79.0,
+        "key": "RLUL5-N9HAN-LXTW8-YLTMF",
+        "featured": false,
+        "discount": 0
+    },
+    {
+        "id": 26,
+        "software": "SoundLab",
+        "version": "1.0",
+        "price": 89.0,
+        "key": "EBLK3-H8NB5-2BZB6-FNKK9",
+        "featured": true,
+        "discount": 40
+    },
+    {
+        "id": 27,
+        "software": "SoundLab",
+        "version": "1.5",
+        "price": 109.0,
+        "key": "UWYPK-PJPHW-RJCGP-Q379E",
+        "featured": false,
+        "discount": 40
+    },
+    {
+        "id": 28,
+        "software": "SoundLab",
+        "version": "2.0",
+        "price": 129.0,
+        "key": "ZS2XA-ENYKT-NRGHZ-4JDGB",
+        "featured": false,
+        "discount": 15
+    },
+    {
+        "id": 29,
+        "software": "Modeler3D",
+        "version": "9.0",
+        "price": 249.0,
+        "key": "3XSZ2-YQHX2-LGBVS-BM856",
+        "featured": false,
+        "discount": 15
+    },
+    {
+        "id": 30,
+        "software": "Modeler3D",
+        "version": "10.0",
+        "price": 279.0,
+        "key": "T9FN3-52KZD-MXX2W-VHVVZ",
+        "featured": false,
+        "discount": 10
+    },
+    {
+        "id": 31,
+        "software": "Modeler3D",
+        "version": "11.0",
+        "price": 299.0,
+        "key": "PMVD3-QQFQL-TUQLB-3Y3M5",
+        "featured": false,
+        "discount": 10
+    }
+]
