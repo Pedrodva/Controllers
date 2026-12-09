@@ -4,16 +4,78 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LicenseShop</title>
+    <meta name="description" content="LicenseShop: tienda de licencias de software con claves al instante.">
+    <title>LicenseShop · Licencias de software</title>
+    <link rel="icon" href="resources/icons/pixelforge.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <h1>LicenseShop</h1>
+    <header class="site-header">
+        <a class="logo" href="#top">License<span>Shop</span></a>
+
+        <form class="search" role="search" id="search-form">
+            <label class="visually-hidden" for="search-input">Buscar software</label>
+            <input id="search-input" type="search" placeholder="Buscar software o versión…" autocomplete="off">
+        </form>
+
+        <div class="header-actions">
+            <button id="theme-toggle" class="btn-icon" type="button" aria-label="Cambiar tema claro/oscuro">🌙</button>
+            <button id="cart-button" class="btn btn-secondary" type="button">
+                🛒 Carrito <span id="cart-count" class="cart-count">0</span>
+            </button>
+        </div>
     </header>
 
+    <section class="hero" id="top">
+        <h1>Licencias de software originales</h1>
+        <p>Recibe tu clave al instante. Todas las versiones, a los mejores precios.</p>
+    </section>
+
     <main id="products"></main>
+
+    <footer class="site-footer">
+        <p>LicenseShop · Proyecto educativo. Los programas y las claves son ficticios.</p>
+    </footer>
+
+    <dialog id="cart-dialog" class="modal">
+        <h2>Tu carrito</h2>
+        <ul id="cart-list" class="cart-list"></ul>
+        <p class="cart-total">Total: <strong id="cart-total">0,00 €</strong></p>
+        <div class="modal-actions">
+            <button id="cart-close" class="btn btn-secondary" type="button">Seguir comprando</button>
+            <button id="cart-checkout" class="btn btn-primary" type="button">Pagar</button>
+        </div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <template id="filters-template">
+        <form class="filters">
+            <label>Categoría
+                <select name="category"><option value="">Todas</option></select>
+            </label>
+            <label>Software
+                <select name="software"><option value="">Todos</option></select>
+            </label>
+            <label>Precio máximo: <output name="priceOutput"></output>
+                <input type="range" name="maxPrice" min="0" step="1">
+            </label>
+            <label>Ordenar por
+                <select name="sort">
+                    <option value="">Aleatorio</option>
+                    <option value="price-asc">Precio: menor a mayor</option>
+                    <option value="price-desc">Precio: mayor a menor</option>
+                    <option value="name">Nombre (A-Z)</option>
+                    <option value="discount">Mayor descuento</option>
+                </select>
+            </label>
+            <label class="checkbox">
+                <input type="checkbox" name="onlyOffers"> Solo ofertas
+            </label>
+            <button type="reset" class="btn btn-secondary">Limpiar</button>
+        </form>
+    </template>
 
     <script type="module" src="scripts/app.js"></script>
 </body>
